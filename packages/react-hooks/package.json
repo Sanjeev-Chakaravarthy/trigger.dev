@@ -1,6 +1,6 @@
 {
   "name": "@trigger.dev/react-hooks",
-  "version": "4.9.0",
+  "version": "4.9.1",
   "description": "trigger.dev react hooks",
   "license": "MIT",
   "publishConfig": {
@@ -30,14 +30,14 @@
   },
   "scripts": {
     "clean": "rimraf dist .tshy .tshy-build .turbo",
-    "build": "tshy && pnpm run update-version",
-    "dev": "tshy --watch",
+    "build": "node init && tshy && pnpm run update-version",
+    "dev": "node init && tshy --watch",
     "typecheck": "tsrs --fast --noEmit",
     "update-version": "tsx ../../scripts/updateVersion.ts",
     "check-exports": "attw --pack ."
   },
   "dependencies": {
-    "@trigger.dev/core": "workspace:^4.9.0",
+    "@trigger.dev/core": "workspace:^4.9.1",
     "swr": "^2.2.5"
   },
   "devDependencies": {

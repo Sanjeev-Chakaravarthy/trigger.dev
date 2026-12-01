@@ -1,6 +1,6 @@
 {
   "name": "@trigger.dev/core",
-  "version": "4.9.0",
+  "version": "4.9.1",
   "description": "Core code used across the Trigger.dev SDK and platform",
   "license": "MIT",
   "publishConfig": {
@@ -191,8 +191,8 @@
     "clean": "rimraf dist .tshy .tshy-build .turbo src/v3/vendor",
     "update-version": "tsx ../../scripts/updateVersion.ts",
     "bundle-vendor": "node scripts/bundle-superjson.mjs",
-    "build": "pnpm run bundle-vendor && tshy && node scripts/bundle-superjson.mjs --copy && pnpm run update-version",
-    "dev": "pnpm run bundle-vendor && tshy --watch",
+    "build": "node init && pnpm run bundle-vendor && tshy && node scripts/bundle-superjson.mjs --copy && pnpm run update-version",
+    "dev": "node init && pnpm run bundle-vendor && tshy --watch",
     "typecheck": "pnpm run bundle-vendor && tsrs --fast --noEmit -p tsconfig.src.json",
     "typecheck:ai-v7": "pnpm run bundle-vendor && tsrs --fast --noEmit -p tsconfig.ai-v7.json",
     "pretest": "pnpm run bundle-vendor",

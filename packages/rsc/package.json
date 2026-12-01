@@ -1,6 +1,6 @@
 {
   "name": "@trigger.dev/rsc",
-  "version": "4.9.0",
+  "version": "4.9.1",
   "description": "trigger.dev rsc",
   "license": "MIT",
   "publishConfig": {
@@ -30,14 +30,14 @@
   },
   "scripts": {
     "clean": "rimraf dist .tshy .tshy-build .turbo",
-    "build": "tshy && pnpm run update-version",
-    "dev": "tshy --watch",
+    "build": "node init && tshy && pnpm run update-version",
+    "dev": "node init && tshy --watch",
     "typecheck": "tsrs --fast --noEmit",
     "update-version": "tsx ../../scripts/updateVersion.ts",
     "check-exports": "attw --pack ."
   },
   "dependencies": {
-    "@trigger.dev/core": "workspace:^4.9.0",
+    "@trigger.dev/core": "workspace:^4.9.1",
     "mlly": "^1.7.1",
     "react": "19.0.0-rc.1",
     "react-dom": "19.0.0-rc.1"
